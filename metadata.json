@@ -1,0 +1,5 @@
+{
+  "name": "FlowState Irrigation",
+  "description": "A cinematic, interactive visualization of a smart irrigation system with real-time Home Assistant integration capabilities.",
+  "requestFramePermissions": []
+}
