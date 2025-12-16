@@ -1,4 +1,4 @@
-# FlowState Irrigation Demo
+# Smart Irrigation Demo
 
 A cinematic, full-screen interactive web application used to demonstrate smart irrigation automation systems. It features a polished, video-like experience with real-time Home Assistant integration capabilities.
 

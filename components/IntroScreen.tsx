@@ -26,7 +26,7 @@ export const IntroScreen: React.FC<IntroScreenProps> = ({ onStart, mode, onToggl
          className="text-center w-full max-w-3xl"
       >
          <h1 className="text-4xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600 mb-4 md:mb-6 tracking-tight leading-tight">
-           FlowState Irrigation
+           Smart Irrigation
          </h1>
          <p className="text-slate-400 text-base md:text-xl max-w-2xl mx-auto mb-8 md:mb-12 leading-relaxed px-4">
            A cinematic demonstration of end-to-end smart agriculture automation. 
